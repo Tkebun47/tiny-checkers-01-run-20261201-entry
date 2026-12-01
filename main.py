@@ -1,1 +1,141 @@
-import zlib,base64;exec(zlib.decompress(base64.b85decode('c-qBSX>Z#`6aKDW!T5tnnoEVG<RhX+fQu#y;@D^tCofPzHh76rc#2$Ixqf?RmZU_bEmHK$8zba$c6N4l=9y!)O!BPY(x);@Syr-gU$S)($4j?Y1gmvWa>*&B51p5gmAxR{EQ>7dg#lO2?rv^hzWQ+g^z#1W(}#C&&r~TZBxHIDc1y09YUdT4Ij-ji^Kfxy{|bs?GTl@ezUZmfUpjrN_IsGl>^Jndr^lU1&s%zS<|ub1EmNs*(lAi^mOAW61)IZaJhqs!>h{%hOH=5pYpV8r&&l&3^_5rC`AjQ$p%j|fp`lM_s{N+*(UE9}-EoHjZ6G;NXunQ(v#Bw&U6@y6b7sGvu4c_@=X{{K&!1b;axNJoa7NdXllnAtaTvs9AmJfNm<9(~^$<n9`46IQKrxuXEH+?Q%tYf|G6TtXW+UikTFf-1Pjajg6eGA0f^a;iv5;h_x?&Q?98Zn%uGEIEDc3|V01UBAFj(xeW*D4K0t}jksKf0+hrVHG{c|P3wR3i*&sB|v1r7^U)i2e~XSlvLudK_##o)5vw=VFngGiCyDP;RF&Ri#!KHHxk;qz!@_Qha4zG?_pb`kJ(kxHMt2&>WPa-foN{(vb85bk_By3=~`LY;LU;LA7r4orjo*^_&~$6I>b(BqciHhC?c4`2vgJ}NHTvWS(W5{DGYLiC!IAz1~d3BX&zu|P}$YkY1O%Q%n{B1kbLT|Kc^5ck|Ae~N=N<O>CLwUbAPi380Ub>kt|pbXD%&FP9LWjHn}yY@|eHM3JOi$<jtM6dZ3JdJku_lwkel}W3ReVKA4Jy)!O?h0MJY>gCE-?qQh=P%GXQf*u=#FDcs_;F#Dr%#H*RxD&b+c3^Nma~#&WPmxma*(kVPd-^82EsW)z9Wtsj||EboAEgAnnN#3`7&MOB54or+k9!pB|aYSPnqWMP^<$x0PidMeQ&3bYf8*iy8v1c5-yc^4A%9j^6_Y(R&tAB*1!}G60?ArEG76>mKDc~tK)UQ6S(#&<A+heQgPf)qvBjdf_EZxg;p_GjzY;`lQxbrg4i0|Q|-1khwUlJwKw2?-P!_FElm9sQXwdaDD@e_+J`2gk?gP%TnB}Ex?N3W!b)g^Rpa9B_ZYowV4h{_@#NXC#z@wY{vR5iB23~|3p=!oTjM%Mk&h5-9BYGMmD)fdwjYtgErg1Fbmxk33(qgoWl?84Ca9`<jFn8d`getslXKv`GLNwgs#rR<5aCG|P5M|ej}#BmbrKW~50o6Mg2*4Zf%gpLo-7pI0U~Z$pGPc_-CyLP`xSQf;t~FsDu$Q=kX^ab%T&+%mbRQ7(!}=2Y&Fc=nz`R%KJ4(z|KwqWi-ePNtWjdYP>3+C>)GMF6{L+8+d&CNsV1LVGnFlbRg$QV0G};bQe}#y+cy#P$#{H0BacR=X@}x%bWMyA-`++LjmPt@*^#P4tg+B<Bcb?w_E-~?ZS*x%1(6f6(sKu1gUVfn%3W9A{T(WIh|1bXim9(fGlAQ#u$d4-S2JOaH6mo_g8PVWnN#xN_O=V(ahJ-}ux-t_)l5{qaP>ACMvrh{phX0DGIsTSV%N%UX>za|1>=JGIdfv>1}u+TWpZ-QCN~{?X<&-ICT|7uC--BRyd7eJGn;a0i22nR2FCD6+LX}bDF2w)Hf6)2-)VU)=pn6aFZFWRl!#yS_A{uY=a_v>>xy!`pO0Em=;h7AkEgpKn=$lrS|87813k2(JuHMTU!eUT6&zg|T0EbL3WALcI=SgQuoygumNeR{Hcx6b0%=)_ZSS)*AOPS@FzwgHB|x3W;O8RJJe<I8%mYu)V-XAEJKZwseBfy{afEg_QtPk@@Z<m{owgcURXrGk8yt!KiimAp+}HpG<R!JYA}MSr`q1Ji6)lR&echl+qtOMv`}j5u99T3ks{`Z!JQ+q2T#AOq5akQ$#6{$bimcIhyTW6asSvFjscrIcd0#9aoJz&rCb!c(rUsU#`(oDo>$KULHky)(l*#L<kFAI`(CBa!RdhabMqVB=tsX_#Ol&BtBDKV83Fc47K%?1i3Hlwzs+%-v^odx>YPqml>aujp(uk!CILS9Toy`LsgXzFy>VB2F$P$%5SDMK}{GU>k(cJ{2Ovhl$W6i7^hsjL~_!Ugta)_FFq*mV0(8W$n$%j6jn1C>>!6L$nwmcLjGPkHoQCyo)d{I{zqoJNbKEwg$SMh0!r`Sr8{=uXgqWav=HFA#R7J(CWq_PCJtYPeyZE(A#-jGk=?Uo(sVH)jcpkUG|OV+QMz^OT`S{UKH&iih1tcNIoQW(1MG=;hTkC}^2ZrS8Do4jR{ho9#nie^E^1g>mK6=ScN5{ZcNV7sfI;$>;}<Bb55hg!A!XgJFlT%(CRm?|5*O0~lgFKZlXv2&5nS~A$>g{azei>R^~<$=n2zKswdz}BtGlA-J;^|bDno>>2H0{$oP{xA5xqXz<9pu2{54HpTmF<qkTH_U5hf53H%x%8?~je<SIPU8BG#D^RY!-`-N6lEYfc9l$tVvU)wrf9jumx*~;0J0G{dC*{Te*{u>>-bH{nSjm;KJ?yIzf34EH6%LR0s8f#=dY8zRD87;q+aF+3br4C<D&-f<&16+LCST$&x5n!8D^Y#={bCvrO#>Y**82VFZSe*?UFB~5508}XPB0hl}bN=6b;D4PI2b=N`Xs)ofqU>dMREgtl|3dty8rg)N_XLn<76Cog|Rimv0rQLs78gk~@4|%7|jwM_|j14XVX|W!h)!;wi~CfoKuq1j4Bt2cZ)SVkskFtE&cu+X8-9a6Zq<CFv&5=#o^+%<>%fOZgKbahZm)`0<9)S_&pr6cOC*0->GU6Gu>2U#sRVMsU^Sj;kZhG#jFjN_XT99CCutk~EB$q&uQHCAe{r<=&?ZZ`k+P&>vg<WHTMi#HAqF)R(&C046T-1aig6kV7+3nO+!-eUXI=hPa^^%$QtRl7CZ=H_jhyKKxe_#C9kpFR1mEdB)KrDPpjcF{!aRIupu0mNbrVMBMxdrNOJO')))
+import json,os,urllib.request as U
+E=os.environ.get("MAKEFUN_ENV_URL") or os._exit(1)
+D=((1,-1),(1,1),(-1,-1),(-1,1));S=[];J=[];M1=[]
+for q in range(32):
+ r,f=q>>2,(q&3)*2+(q>>2&1);S+=[[]];J+=[[]]
+ for dr,df in D:
+  a,b=r+dr,f+df;S[q]+=[a*4+b//2 if 0<=a<8 and 0<=b<8 else -1]
+  a+=dr;b+=df;J[q]+=[a*4+b//2 if 0<=a<8 and 0<=b<8 else -1]
+ A=(0,0,2,4,7,11,16,0)
+ M1+=[A[r]+3*(2<=r<=5 and 2<=f<=5)-(f in(0,7))+8*(r==0 and f in(2,6))+4*(r==0 and f==4)]
+z=9
+def R():
+ global z;z^=z<<13;z^=z>>7;z^=z<<17;return z&((1<<64)-1)
+Z=[R() for _ in range(129)]
+T={};M=100000;GN=0;GL=0;GA=0;GK=[];GH=[]
+def V(b,w,k,s):
+ t=n=0
+ for u,sg in((b,1),(w,-1)):
+  m=u
+  while m:
+   l=m&-m;q=l.bit_length()-1;m^=l;i=q if sg>0 else 31-q
+   if k&l:t+=sg*300;n+=sg*300
+   else:t+=sg*(100+M1[i]);n+=sg*100
+ t+=int(n*(24-b.bit_count()-w.bit_count())/96)
+ return t if s<1 else -t
+def G(b,w,k,s):
+ o=[];q2=[];u=b if s==0 else w;t=w if s==0 else b;v=b|w
+ def j(q,v,t,c,p):
+  f=False
+  for x in d:
+   l=J[q][x]
+   if l<0 or v>>l&1:continue
+   y=S[q][x]
+   if not t>>y&1:continue
+   f=True;e=c|1<<y;n=p+(l,);r=not g and(l>=28 if s==0 else l<4)
+   if r:o.append((a,l,e,1,n))
+   else:j(l,v&~(1<<y),t&~(1<<y),e,n)
+  if not f and c:o.append((a,q,c,0,p))
+ m=u
+ while m:
+  l=m&-m;q=l.bit_length()-1;m^=l
+  g=(k&l)!=0;d=range(4) if g else range(s*2,s*2+2);a=q
+  j(q,v&~l,t,0,(q,))
+  for x in d:
+   t2=S[q][x]
+   if t2>=0 and not v>>t2&1:
+    r=not g and(t2>=28 if s==0 else t2<4);q2.append((q,t2,0,1 if r else 0,(q,t2)))
+ return o or q2
+def Q(t):
+ p=t.split();b=w=k=0;h=0
+ for i,c in enumerate(p[0]):
+  if c!='.':
+   x=1<<i;j='bBwW'.index(c);h^=Z[j*32+i]
+   if j<2:b|=x
+   else:w|=x
+   if c in 'BW':k|=x
+ if p[1]=='w':h^=Z[128]
+ return b,w,k,0 if p[1]=='b' else 1,int(p[2]),h
+def mk(b,w,k,d,h,m):
+ f=m&31;t=m>>5&31;c=m>>11;g=m>>10&1;u=d;wk=k>>f&1
+ h^=Z[(u*2+wk)*32+f]^Z[(u*2+(wk|g))*32+t]^Z[128]
+ x=c
+ while x:
+  l=x&-x;q=l.bit_length()-1;x^=l;h^=Z[((1-u)*2+(k>>q&1))*32+q]
+ if u==0:b^=1<<f|1<<t;w&=~c
+ else:w^=1<<f|1<<t;b&=~c
+ k&=~c
+ if wk:k^=1<<f|1<<t
+ elif g:k|=1<<t
+ return b,w,k,h
+def nm(b,w,k,d,q,g,h,dp,al,be,pl):
+ global GN,GA
+ GN+=1
+ if GL and GN>=GL:GA=1;return 0
+ if q>=40 or g>=400:return 0
+ vs=G(b,w,k,d)
+ if not vs:return -M+pl
+ cp=vs[0][2]!=0
+ if dp<=0 and not cp:return V(b,w,k,d)
+ if dp<0:dp=0
+ lf=400-g;ky=h^Z[q]^Z[lf%128];e=T.get(ky);tm=0
+ if e:
+  tm=e[3]
+  if e[0]>=dp:
+   c=e[1]-pl*(e[1]>M-200)+pl*(e[1]<-M+200)
+   if e[2]==1 or e[2]==2 and c>=be or e[2]==3 and c<=al:return c
+ ps=[]
+ for v in vs:
+  p=v[0]|v[1]<<5|v[3]<<10|v[2]<<11;kk=0
+  if p==tm:kk=6000000
+  elif v[2]:kk=5000000+v[2].bit_count()
+  elif v[3]:kk=4000000
+  elif p==GK[pl]:kk=3000000
+  else:kk=GH[d*1024+v[0]*32+v[1]]
+  ps.append((-kk,p,v))
+ ps.sort();a0=al;bs=-M-1;bm=0
+ for _,p,v in ps:
+  nb,nw,nk,nh=mk(b,w,k,d,h,p)
+  c=-nm(nb,nw,nk,1-d,0 if v[2] else q+1,g+1,nh,dp-1,-be,-al,pl+1)
+  if GA:return 0
+  if c>bs:bs=c;bm=p
+  if c>al:al=c
+  if al>=be:
+   if v[2]==0==v[3]:GK[pl]=p;GH[d*1024+v[0]*32+v[1]]+=dp*dp+1
+   break
+ ss=bs+pl*(bs>M-200)-pl*(bs<-M+200)
+ T[ky]=(dp,ss,1+2*(bs<=a0)+(bs>=be),bm)
+ return bs
+def rt(b,w,k,d,q,g,h,bd):
+ global GN,GA,GK,GH,GL
+ vs=G(b,w,k,d)
+ if not vs:return None
+ if len(vs)==1:return vs[0]
+ GN=0;GA=0;GK=[0]*128;GH=[0]*2048
+ sc=[(v,0) for v in vs]
+ for dp in range(1,65):
+  GL=bd;al=-M-1
+  for i,(v,_) in enumerate(sc):
+   p=v[0]|v[1]<<5|v[3]<<10|v[2]<<11
+   nb,nw,nk,nh=mk(b,w,k,d,h,p)
+   c=-nm(nb,nw,nk,1-d,0 if v[2] else q+1,g+1,nh,dp-1,-M-1,-al,1)
+   if GA:break
+   sc[i]=(v,c)
+   if c>al:al=c
+  if GA:break
+  sc.sort(key=lambda t:-t[1]);bt=sc[0][0]
+ return bt
+def P(p,d):
+ try:
+  with U.urlopen(E+p,json.dumps(d).encode()) as r:return json.load(r)
+ except Exception:return {}
+while 1:
+ g=P('/game',{})
+ if g.get('status')=='done':break
+ while g.get('status')=='your_move':
+  lm=g['legal_moves'];b,w,k,sd,q,h=Q(g['position']);r=g.get('opponent_rating',0)
+  n={0:2000,1:7000,2:16000}[(r>700)+(r>1100)]
+  mv=rt(b,w,k,sd,q,g['plies'],h,n)
+  t=''.join("abcdefgh"[2*(x&3)+((x>>2)&1)]+str((x>>2)+1)for x in mv[4]) if mv else lm[0]
+  if t not in lm:t=lm[0]
+  g=P('/move',{'game':g['game'],'move':t})
