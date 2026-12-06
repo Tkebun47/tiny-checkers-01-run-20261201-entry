@@ -18,7 +18,7 @@ def V(b,w,k,s):
    else:t+=sg*(100+M1[i]);n+=sg*100
  t+=n*(24-b.bit_count()-w.bit_count())//96
  return t if s<1 else -t
-def G(b,w,k,s):
+def G(b,w,k,s,R=0):
  o=[];q2=[];u,t=(b,w)if s<1 else(w,b);v=b|w
  def j(q,v,t,c,p):
   f=0
@@ -27,7 +27,7 @@ def G(b,w,k,s):
    if l<0 or v>>l&1:continue
    y=S[q][x]
    if not t>>y&1:continue
-   f=1;e=c|1<<y;n=p+(l,);r=not g and(l>=28 if s==0 else l<4)
+   f=1;e=c|1<<y;n=p+(l,)if R else p;r=not g and(l>=28 if s==0 else l<4)
    if r:o.append((a,l,e,1,n))
    else:j(l,v&~(1<<y),t&~(1<<y),e,n)
   if not f and c:o.append((a,q,c,0,p))
@@ -38,7 +38,7 @@ def G(b,w,k,s):
   for x in d:
    t2=S[q][x]
    if t2>=0 and not v>>t2&1:
-    r=not g and(t2>=28 if s==0 else t2<4);q2.append((q,t2,0,r,(q,t2)))
+    r=not g and(t2>=28 if s==0 else t2<4);q2.append((q,t2,0,r,(q,t2)if R else 0))
  return o or q2
 def Q(t):
  p=t.split();b=w=k=h=0
@@ -65,14 +65,14 @@ def mk(b,w,k,d,h,m):
 def nm(b,w,k,d,q,g,h,dp,al,be,pl):
  global GN,GA
  GN+=1
- if GL and GN>=GL:GA=1;return 0
+ if GN>=GL:GA=1;return 0
  if q>=40 or g>=400:return 0
  vs=G(b,w,k,d)
  if not vs:return -M+pl
  cp=vs[0][2]
  if dp<=0 and not cp:return V(b,w,k,d)
  if dp<0:dp=0
- ky=h^Z[q]^Z[(400-g)%128];e=T.get(ky);tm=e[3]if e else 0
+ ky=h^Z[q]^Z[g%128];e=T.get(ky);tm=e[3]if e else 0
  if e and e[0]>=dp:
    c=e[1]-pl*(e[1]>M-200)+pl*(e[1]<-M+200)
    if e[2]==1 or e[2]==2 and c>=be or e[2]==3 and c<=al:return c
@@ -98,7 +98,7 @@ def nm(b,w,k,d,q,g,h,dp,al,be,pl):
  return bs
 def rt(b,w,k,d,q,g,h,bd):
  global GN,GA,GK,GH,GL,SP
- vs=G(b,w,k,d)
+ vs=G(b,w,k,d,1)
  if not vs:return None
  if not vs[1:]:return vs[0]
  GN=0;GA=0;GK=[0]*128;GH=[0]*2048;len(T)>7e5 and T.clear()
@@ -123,7 +123,7 @@ while 1:
  if g['status']=='done':break
  while g['status']=='your_move':
   lm=g['legal_moves'];b,w,k,sd,q,h=Q(g['position']);r=g['opponent_rating']
-  mv=rt(b,w,k,sd,q,g['plies'],h,max(1500,min(40000,(13e6-SP)//((25-g['game'])*50)*(5,8,12)[(r>700)+(r>1100)]/10)))
+  mv=rt(b,w,k,sd,q,g['plies'],h,max(1500,min(60000,(15e6-SP)//((25-g['game'])*50)*(5,8,12)[(r>700)+(r>1100)]/10)))
   t=''.join("abcdefgh"[2*(x&3)+(x>>2&1)]+str((x>>2)+1)for x in mv[4]) if mv else lm[0]
   t=t if t in lm else lm[0]
   g=P('/move',{'game':g['game'],'move':t})
